@@ -1274,8 +1274,8 @@
       "upstream_version": "v1.26.0"
     },
     {
-      "build_plan_digest": "sha256:a64e354481e9cb82f1199fe3a5b83e6768990052d9be8da6893b6091fb87c211",
-      "created_at": "2026-07-11T15:13:39Z",
+      "build_plan_digest": "sha256:e999b6a6519b15c58c2076cd845d511fa3a5d72342d29e426baae9cdc15daf65",
+      "created_at": "2026-12-28T09:07:42Z",
       "deb_control": {
         "architecture": "amd64",
         "package": "tokei-musl",
@@ -1291,17 +1291,17 @@
       "sha256": "sha256:f8a6dbd728fe6b1a0df155b3314206d78feb3060c1c273d6434b07e0d23691e9",
       "size": 1295502,
       "upstream": {
-        "etag": "\"0x8DE47D901926B6C\"",
-        "last_modified": "Tue, 30 Dec 2025 19:24:09 GMT",
-        "sha256": "sha256:88b120d91185aae4b5de80cf4a32b5da6a74f179b6a68528074ad6320b69b25f",
-        "size": 1566592,
+        "etag": "\"0x8DF5A1B577ECD03\"",
+        "last_modified": "Mon, 14 Dec 2026 19:49:18 GMT",
+        "sha256": "sha256:bae94f87124f5cfbff3c3084ce6084749ee816d7d0569cdb2c94f4d540e57e3b",
+        "size": 1564470,
         "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tokei-14.0.0/tokei-14.0.0-x86_64-unknown-linux-musl.tar.gz"
       },
       "upstream_version": "v14.0.0"
     },
     {
-      "build_plan_digest": "sha256:8282c87e06380e6ffec9a1e65cad655ed8e8e03eef6d41a5a94d2da3adf1405d",
-      "created_at": "2026-10-01T13:02:17Z",
+      "build_plan_digest": "sha256:21d82e9b4403db80796138ec770f223f3516fe79ab415a20ad8dc7a54d01ed16",
+      "created_at": "2026-12-28T09:07:42Z",
       "deb_control": {
         "architecture": "amd64",
         "package": "tokei-musl",
@@ -1317,10 +1317,10 @@
       "sha256": "sha256:71751ed6856eb17fa0dcc1d77416915e38eeaea25d11da473b78c5c4a6624f50",
       "size": 1242886,
       "upstream": {
-        "etag": "\"0x8DF11C6B0870972\"",
-        "last_modified": "Sun, 13 Sep 2026 18:41:57 GMT",
-        "sha256": "sha256:0e47da89fa9398173a27a7b4b197edcebfd9a6233e27780ec6a00fea0697c677",
-        "size": 1494113,
+        "etag": "\"0x8DF5A3C1A8CB51C\"",
+        "last_modified": "Mon, 14 Dec 2026 23:43:49 GMT",
+        "sha256": "sha256:fdb76b91b7826b6b0301df0df7d62d36e7d11336a687732804690a072504376d",
+        "size": 1494242,
         "url": "https://github.com/cargo-bins/cargo-quickinstall/releases/download/tokei-15.0.0/tokei-15.0.0-x86_64-unknown-linux-musl.tar.gz"
       },
       "upstream_version": "v15.0.0"
@@ -1583,8 +1583,8 @@
       "upstream_version": "0.10.0-1"
     }
   ],
-  "generated_at": "2026-10-01T13:02:17Z",
-  "plan_digest": "sha256:4de39930d845dcfe5ec9f226b96679f80496399ebe422e8a2316c7cd8836d63f",
+  "generated_at": "2026-12-28T09:07:42Z",
+  "plan_digest": "sha256:ba06e2dffaa47fbcbbbd5fc874ca4f5ee4cec27331939490b6a25125f40c561c",
   "publications": [
     {
       "artifact": {
