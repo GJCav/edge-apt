@@ -303,3 +303,70 @@ def _case() -> E2ETestCase:
         version="1.1.7-1",
         commands=(("doggo", "--version"),),
     )
+
+
+@pytest.mark.parametrize(
+    ("automatic", "version", "blocked"),
+    [
+        (False, "", False),
+        (True, "0.10.0-1", False),
+        (True, "0.11.0-1", False),
+        (True, "0.11.0-1", True),
+    ],
+)
+def test_e2e_pinned_case_after_dependency(
+    monkeypatch: pytest.MonkeyPatch, automatic: bool, version: str, blocked: bool
+) -> None:
+    from edgeapt.e2e import E2EGroup, _run_group  # pyright: ignore[reportPrivateUsage]
+
+    cases = tuple(
+        E2ETestCase(
+            suite="noble",
+            arch="amd64",
+            source_ids=(name,),
+            package=name,
+            version=pin,
+            commands=((name, "--version"),),
+        )
+        for name, pin in (("yazi", "26.5.6-1"), ("zoxide", "0.10.0-1"))
+    )
+    calls: list[list[str]] = []
+
+    def run(args: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        calls.append(args)
+        out = ""
+        if args[:2] == ["docker", "run"]:
+            out = "cid"
+        elif args[3:] == ["apt-mark", "showauto", "zoxide"]:
+            out = "zoxide\n" if automatic else ""
+        elif args[3:] == ["dpkg-query", "-W", "-f=${Version}", "zoxide"]:
+            out = version
+        elif args[3:] == ["dpkg", "--remove", "zoxide"] and blocked:
+            return subprocess.CompletedProcess(args, 1, "", "dependency problems")
+        return subprocess.CompletedProcess(args, 0, out, "")
+
+    monkeypatch.setattr("edgeapt.e2e.subprocess.run", run)
+    group = E2EGroup(suite="noble", arch="amd64", image="ubuntu:24.04", cases=cases)
+
+    def exercise() -> None:
+        _run_group(
+            group=group, port=12345, test_keyring="/test.gpg", apt_cache=False, on_event=None
+        )
+
+    install = list(docker_install_args("cid", cases[1]))
+    remove = ["docker", "exec", "cid", "dpkg", "--remove", "zoxide"]
+    if blocked:
+        with pytest.raises(CommandError, match="dependency problems"):
+            exercise()
+        assert install not in calls
+        assert calls[-1] == ["docker", "rm", "-f", "cid"]
+        return
+
+    exercise()
+    query = ["docker", "exec", "cid", "dpkg-query", "-W", "-f=${Version}", "zoxide"]
+    assert (query in calls) == automatic
+    assert (remove in calls) == (automatic and version != cases[1].version)
+    if remove in calls:
+        assert calls.index(list(docker_remove_args("cid", cases[0]))) < calls.index(remove)
+        assert calls.index(remove) < calls.index(install)
+    assert calls.index(install) < calls.index(["docker", "exec", "cid", "zoxide", "--version"])

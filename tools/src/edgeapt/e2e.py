@@ -353,6 +353,24 @@ def docker_remove_args(container_id: str, case: E2ETestCase) -> tuple[str, ...]:
     )
 
 
+def _remove_conflicting_dependency(container: str, case: E2ETestCase) -> None:
+    # Removing an earlier test package can leave a newer dependency installed.
+    context = _context_for_case(stage="dependency-check", case=case)
+    prefix = ("docker", "exec", container)
+    auto = _run_checked((*prefix, "apt-mark", "showauto", case.package), context)
+    if case.package not in auto.stdout.splitlines():
+        return
+    version = _run_checked(
+        (*prefix, "dpkg-query", "-W", "-f=${Version}", case.package), context
+    )
+    if version.stdout.strip() != case.version:
+        # dpkg refuses removal if another installed package still requires it.
+        _run_checked(
+            (*prefix, "dpkg", "--remove", case.package),
+            _context_for_case(stage="dependency-remove", case=case),
+        )
+
+
 def _run_group(
     *,
     group: E2EGroup,
@@ -402,7 +420,9 @@ def _run_group(
                 ),
                 E2ECommandContext(stage="setup", suite=group.suite, arch=group.arch),
             )
-            for case in group.cases:
+            for index, case in enumerate(group.cases):
+                if index and group.cases[index - 1].package != case.package:
+                    _remove_conflicting_dependency(container, case)
                 installed = False
                 try:
                     _run_checked(
