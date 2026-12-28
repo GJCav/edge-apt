@@ -22,3 +22,9 @@ upstream:
     suites: [focal, jammy, noble, resolute]
     url: "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-v2-v1.19.32.deb"
     sha256: "sha256:968bcf66cb7941e1e0a3d7b842abd80179a859cd514561b73303fca99e255475"
+
+  - version: 1.19.36
+    arch: amd64
+    suites: [focal, jammy, noble, resolute]
+    url: "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-v2-v1.19.36.deb"
+    sha256: "sha256:efc910d10fe58fa1d378587a67bccaa22dd18a21d0a75c7671f32a1dd55d7a6a"

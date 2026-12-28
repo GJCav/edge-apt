@@ -18,3 +18,9 @@ upstream:
     suites: [focal, jammy, noble, resolute]
     url: "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat_0.26.1_amd64.deb"
     sha256: "sha256:ad59954aa1540e526f97267f60557ea5ef4c7dcf91a0811254134537cb353a3c"
+
+  - version: 0.27.0
+    arch: amd64
+    suites: [jammy, noble, resolute]
+    url: "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat_0.27.0_amd64.deb"
+    sha256: "sha256:cbcdec9f7a1fa051a2ff931a6db3219cc714717eb0b316368baecda34df824ab"

@@ -28,3 +28,11 @@ upstream:
     url: "https://releases.astral.sh/github/uv/releases/download/0.11.28/uv-x86_64-unknown-linux-gnu.tar.gz"
     sha256: "sha256:e490a6464492183c5d4534a5527fb4440f7f2bb2f228162ad7e4afe076dc0224"
     strip_components: 1
+
+  - version: 0.14.0
+    revision: 1
+    arch: amd64
+    suites: [jammy, noble, resolute]
+    url: "https://releases.astral.sh/github/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+    sha256: "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+    strip_components: 1

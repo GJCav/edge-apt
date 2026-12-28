@@ -27,6 +27,32 @@
       "upstream_version": "v1.24.0"
     },
     {
+      "build_plan_digest": "sha256:87b969a7cd8aab242b67f43868426f72abfc57431e06f1019e0ea8368c2896c4",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "argc",
+        "version": "1.25.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "1.25.0-1",
+        "package": "argc"
+      },
+      "path": "packages/argc/argc_1.25.0-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:ae4d57fd96c183b9b5cf3593c441324481fe767ce759f50f0397c83823f2c95c",
+      "size": 460732,
+      "upstream": {
+        "etag": "\"0x8DF475DFF0F1655\"",
+        "last_modified": "Fri, 20 Nov 2026 23:28:34 GMT",
+        "sha256": "sha256:cb31d8709a09d382928955ffa32aee0d6948ad771576b9f2c1bfc7a81319631e",
+        "size": 521545,
+        "url": "https://github.com/sigoden/argc/releases/download/v1.25.0/argc-v1.25.0-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "upstream_version": "v1.25.0"
+    },
+    {
       "build_plan_digest": "sha256:4d7cb627897a8b53d7508356665e845669490393806088d1dc386d8948aa77da",
       "created_at": "2026-07-11T15:13:39Z",
       "deb_control": {
@@ -75,6 +101,31 @@
         "url": "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat_0.26.1_amd64.deb"
       },
       "upstream_version": "0.26.1"
+    },
+    {
+      "build_plan_digest": "sha256:ea845adb72871563f8c848bfb35a3a61f3efa668c6049ff9562c0d7811516533",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "bat",
+        "version": "0.27.0"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.27.0",
+        "package": "bat"
+      },
+      "path": "packages/bat/bat_0.27.0_amd64.deb",
+      "sha256": "sha256:cbcdec9f7a1fa051a2ff931a6db3219cc714717eb0b316368baecda34df824ab",
+      "size": 3323424,
+      "upstream": {
+        "etag": "\"0x8DF4D20E319FAED\"",
+        "last_modified": "Sat, 28 Nov 2026 07:26:15 GMT",
+        "sha256": "sha256:cbcdec9f7a1fa051a2ff931a6db3219cc714717eb0b316368baecda34df824ab",
+        "size": 3323424,
+        "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat_0.27.0_amd64.deb"
+      },
+      "upstream_version": "0.27.0"
     },
     {
       "build_plan_digest": "sha256:20716d5b5cec7602e68de5b8b7703d8b5e9333bcf3feb584eac7c6963279d676",
@@ -202,6 +253,31 @@
       "upstream_version": "2.73.0"
     },
     {
+      "build_plan_digest": "sha256:b87413d44b23b186345a04e7f8ce02e320468d3675de5d7b865ef98d93fc4847",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "chezmoi",
+        "version": "2.75.0"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "2.75.0",
+        "package": "chezmoi"
+      },
+      "path": "packages/chezmoi/chezmoi_2.75.0_amd64.deb",
+      "sha256": "sha256:979e9bd52b9016a8458010777d74558331db9dfce203e42e130640f3290f9db0",
+      "size": 16828546,
+      "upstream": {
+        "etag": "\"0x8DF55896C2872B7\"",
+        "last_modified": "Wed, 09 Dec 2026 00:14:42 GMT",
+        "sha256": "sha256:979e9bd52b9016a8458010777d74558331db9dfce203e42e130640f3290f9db0",
+        "size": 16828546,
+        "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.deb"
+      },
+      "upstream_version": "2.75.0"
+    },
+    {
       "build_plan_digest": "sha256:60879e8ec9b5f3afb30468aabbc452373797324bd9ead2f91b06d9370fb29799",
       "created_at": "2026-07-11T15:13:39Z",
       "deb_control": {
@@ -254,6 +330,32 @@
       "upstream_version": "v0.71.0"
     },
     {
+      "build_plan_digest": "sha256:0a8087e4ee6ccf667a5089576d271572e3961a13ad05469188b3fc9532d2c33a",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "difftastic",
+        "version": "0.72.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic"
+      },
+      "path": "packages/difftastic/difftastic_0.72.0-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:f8109a259fb4c259acce98d4bc2d3b70bae8d20977d91dbe572966069c3981f4",
+      "size": 7048326,
+      "upstream": {
+        "etag": "\"0x8DF360126B24B2D\"",
+        "last_modified": "Thu, 29 Oct 2026 21:11:08 GMT",
+        "sha256": "sha256:33ea1f003081e9f2422299a434e6040c89085bd9f102b08f3fe30393720d5d4a",
+        "size": 10080176,
+        "url": "https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "upstream_version": "v0.72.0"
+    },
+    {
       "build_plan_digest": "sha256:cb9b1584a0cd7bfc07a74412848528b1ceefea468b2bc50b60b3c2dc5ac5f577",
       "created_at": "2026-07-11T15:13:39Z",
       "deb_control": {
@@ -304,6 +406,32 @@
         "url": "https://github.com/Wilfred/difftastic/releases/download/0.71.0/difft-0.71.0-x86_64-unknown-linux-musl.tar.gz"
       },
       "upstream_version": "v0.71.0"
+    },
+    {
+      "build_plan_digest": "sha256:9936841a098c2ef1d72e951a303a491d4745d0eda0aa0428f755c504b05c22cb",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "difftastic-musl",
+        "version": "0.72.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic-musl"
+      },
+      "path": "packages/difftastic-musl/difftastic-musl_0.72.0-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:50f8b41db05a70a86424ac8c91801b58fd7ba0c34e5698473eeebe0b6e851e0c",
+      "size": 7097596,
+      "upstream": {
+        "etag": "\"0x8DF3601342645E9\"",
+        "last_modified": "Thu, 29 Oct 2026 21:11:30 GMT",
+        "sha256": "sha256:27b9c1fe038a95682eed241265a3cacb781227730f106104b617e10067d38ff4",
+        "size": 10151788,
+        "url": "https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "upstream_version": "v0.72.0"
     },
     {
       "build_plan_digest": "sha256:f74eee8e42a46a3a647ccdbb730cfffd9a74e71e5f45d130e8dc31596899ceaf",
@@ -382,6 +510,32 @@
         "url": "https://github.com/mr-karan/doggo/releases/download/v1.4.0/doggo-linux-x86_64.tar.gz"
       },
       "upstream_version": "v1.4.0"
+    },
+    {
+      "build_plan_digest": "sha256:94e14f5f9c8388c1f3209092053b64afdf4d61caf8d7587a1a768d8b9ba1d2a6",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "doggo",
+        "version": "1.5.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "1.5.0-1",
+        "package": "doggo"
+      },
+      "path": "packages/doggo/doggo_1.5.0-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:4a82408cb200518d6a7dc14ab87510661557a405cabc7de7959d3b0396d555c0",
+      "size": 5090248,
+      "upstream": {
+        "etag": "\"0x8DF59A26F86C5B3\"",
+        "last_modified": "Mon, 14 Dec 2026 05:23:50 GMT",
+        "sha256": "sha256:61e05402b9f00b7e9a655f2c2f78b82a9c5d1465c0080e38998110dc75b07614",
+        "size": 6218077,
+        "url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-x86_64.tar.gz"
+      },
+      "upstream_version": "v1.5.0"
     },
     {
       "build_plan_digest": "sha256:fe8c7ff1b760e48b6ebdf154dfbbfc84cff757ebdf309cbc9500f2432b039e0a",
@@ -509,6 +663,31 @@
       "upstream_version": "10.5.0"
     },
     {
+      "build_plan_digest": "sha256:9204c1b145bce6106662339c975d4f803ede67b1ef8683c109efc7853c59bc96",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "fd",
+        "version": "10.5.2"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "10.5.2",
+        "package": "fd"
+      },
+      "path": "packages/fd/fd_10.5.2_amd64.deb",
+      "sha256": "sha256:342a9d1618c4340668cb7ad96d353064bf226ac403add80e587103975d5fa49c",
+      "size": 1437022,
+      "upstream": {
+        "etag": "\"0x8DF3CA0C5A33886\"",
+        "last_modified": "Sat, 07 Nov 2026 07:28:51 GMT",
+        "sha256": "sha256:342a9d1618c4340668cb7ad96d353064bf226ac403add80e587103975d5fa49c",
+        "size": 1437022,
+        "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_amd64.deb"
+      },
+      "upstream_version": "10.5.2"
+    },
+    {
       "build_plan_digest": "sha256:12ecf5cc7360ed6f9875361a8d09fedfd91426d9bf2454a15f406478ea57580c",
       "created_at": "2026-07-13T06:45:33Z",
       "deb_control": {
@@ -611,6 +790,32 @@
         "url": "https://github.com/junegunn/fzf/releases/download/v0.74.4/fzf-0.74.4-linux_amd64.tar.gz"
       },
       "upstream_version": "v0.74.4"
+    },
+    {
+      "build_plan_digest": "sha256:c81fed19b7fc874773b9e33f6a07c89db472182ad8c03c758dc4c7cf6b9b0919",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "fzf",
+        "version": "0.77.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.77.0-1",
+        "package": "fzf"
+      },
+      "path": "packages/fzf/fzf_0.77.0-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:5f74d1f3596524114f56045fc347b8d2b32b90bc91937ad6520f81ce40813bc5",
+      "size": 2021844,
+      "upstream": {
+        "etag": "\"0x8DF6368C7274B03\"",
+        "last_modified": "Sat, 26 Dec 2026 15:56:17 GMT",
+        "sha256": "sha256:20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831",
+        "size": 2416843,
+        "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz"
+      },
+      "upstream_version": "v0.77.0"
     },
     {
       "build_plan_digest": "sha256:1257cadb1544083415fae7676e717e7f97a54ffcdae2bf69f510dcc484b91172",
@@ -737,6 +942,81 @@
         "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-1/jellyfin-ffmpeg8_8.1.3-1-resolute_amd64.deb"
       },
       "upstream_version": "8.1.3-1-resolute"
+    },
+    {
+      "build_plan_digest": "sha256:0e029e1978aaf52484d9edf0226cfe585513e300bef1606607ea0172672ae713",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "jellyfin-ffmpeg8",
+        "version": "8.1.3-2-jammy"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "8.1.3-2-jammy",
+        "package": "jellyfin-ffmpeg8"
+      },
+      "path": "packages/jellyfin-ffmpeg8/jellyfin-ffmpeg8_8.1.3-2-jammy_amd64.deb",
+      "sha256": "sha256:48ed3742040dda6ec1d0189a049366a851d4f9ea979a3b02b1ee0ef1758329c6",
+      "size": 51656082,
+      "upstream": {
+        "etag": "\"0x8DF39DF915CE3FC\"",
+        "last_modified": "Tue, 03 Nov 2026 19:20:48 GMT",
+        "sha256": "sha256:48ed3742040dda6ec1d0189a049366a851d4f9ea979a3b02b1ee0ef1758329c6",
+        "size": 51656082,
+        "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg8_8.1.3-2-jammy_amd64.deb"
+      },
+      "upstream_version": "8.1.3-2-jammy"
+    },
+    {
+      "build_plan_digest": "sha256:d8e2d77b9b0e9841f0a95bcb6af0204e115438556013319dc13848027ece8dd5",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "jellyfin-ffmpeg8",
+        "version": "8.1.3-2-noble"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "8.1.3-2-noble",
+        "package": "jellyfin-ffmpeg8"
+      },
+      "path": "packages/jellyfin-ffmpeg8/jellyfin-ffmpeg8_8.1.3-2-noble_amd64.deb",
+      "sha256": "sha256:22e3bbb6ca67f4d7badb16ae4a3c677940b97cb76eb273af7d70f6cb2b9b62bf",
+      "size": 52721628,
+      "upstream": {
+        "etag": "\"0x8DF39DF9439629F\"",
+        "last_modified": "Tue, 03 Nov 2026 19:20:53 GMT",
+        "sha256": "sha256:22e3bbb6ca67f4d7badb16ae4a3c677940b97cb76eb273af7d70f6cb2b9b62bf",
+        "size": 52721628,
+        "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg8_8.1.3-2-noble_amd64.deb"
+      },
+      "upstream_version": "8.1.3-2-noble"
+    },
+    {
+      "build_plan_digest": "sha256:3073a6f9be70fd8636994bf86868a9d3f47c051c69016f98fb0732e1e294c071",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "jellyfin-ffmpeg8",
+        "version": "8.1.3-2-resolute"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "8.1.3-2-resolute",
+        "package": "jellyfin-ffmpeg8"
+      },
+      "path": "packages/jellyfin-ffmpeg8/jellyfin-ffmpeg8_8.1.3-2-resolute_amd64.deb",
+      "sha256": "sha256:e8876066aa6579b1a00e21381e5400021e53a982723257bec6a3cef6c1ad4068",
+      "size": 53350004,
+      "upstream": {
+        "etag": "\"0x8DF39DF9309183B\"",
+        "last_modified": "Tue, 03 Nov 2026 19:20:51 GMT",
+        "sha256": "sha256:e8876066aa6579b1a00e21381e5400021e53a982723257bec6a3cef6c1ad4068",
+        "size": 53350004,
+        "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg8_8.1.3-2-resolute_amd64.deb"
+      },
+      "upstream_version": "8.1.3-2-resolute"
     },
     {
       "build_plan_digest": "sha256:4196b75a9574573e56892f0292c8ac130ee96c244165d23e849397169ec4dec2",
@@ -890,6 +1170,31 @@
         "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-v2-v1.19.32.deb"
       },
       "upstream_version": "1.19.32"
+    },
+    {
+      "build_plan_digest": "sha256:4bf791b3f8e8c2893e00cb131bbf47988fa35811c694f687b8da3799fa83c5d2",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "mihomo",
+        "version": "1.19.36"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "1.19.36",
+        "package": "mihomo"
+      },
+      "path": "packages/mihomo/mihomo_1.19.36_amd64.deb",
+      "sha256": "sha256:efc910d10fe58fa1d378587a67bccaa22dd18a21d0a75c7671f32a1dd55d7a6a",
+      "size": 24992134,
+      "upstream": {
+        "etag": "\"0x8DF61C4222A552C\"",
+        "last_modified": "Thu, 24 Dec 2026 13:45:12 GMT",
+        "sha256": "sha256:efc910d10fe58fa1d378587a67bccaa22dd18a21d0a75c7671f32a1dd55d7a6a",
+        "size": 24992134,
+        "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-v2-v1.19.36.deb"
+      },
+      "upstream_version": "1.19.36"
     },
     {
       "build_plan_digest": "sha256:f8149abc3c73299224566676b1282fa4a5cd09105ccf4da16b2aacd1df148f9b",
@@ -1097,6 +1402,32 @@
       "upstream_version": "v0.5.4"
     },
     {
+      "build_plan_digest": "sha256:3844ecc33b5eae3dafc697c0842f68250220acd6043e35963dd71f338a1ccfa8",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "prek",
+        "version": "0.6.2-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.6.2-1",
+        "package": "prek"
+      },
+      "path": "packages/prek/prek_0.6.2-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:46f10342f53433cc00bccbe9d8e24cd1bd46ca2818e51f2c22c4480f08caa87f",
+      "size": 4687914,
+      "upstream": {
+        "etag": "\"0x8DF5F24DC5D456C\"",
+        "last_modified": "Mon, 21 Dec 2026 05:40:03 GMT",
+        "sha256": "sha256:fb79ab5581e7aec52bb13c5e00903c71f8e2e7502af9d4b0a5428229cd735e00",
+        "size": 5983744,
+        "url": "https://github.com/j178/prek/releases/download/v0.6.2/prek-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "upstream_version": "v0.6.2"
+    },
+    {
       "build_plan_digest": "sha256:aa182f828cf3235ddff126925f459e743765f97ffb16269e1c20e5b4c177c69a",
       "created_at": "2026-07-13T03:37:54Z",
       "deb_control": {
@@ -1198,6 +1529,31 @@
       "upstream_version": "1.75.1"
     },
     {
+      "build_plan_digest": "sha256:52ffcf38c68198d41c3f5308f55454c4c1bed177b9abe21461e59219076c3fa1",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "rclone",
+        "version": "1.76.1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "1.76.1",
+        "package": "rclone"
+      },
+      "path": "packages/rclone/rclone_1.76.1_amd64.deb",
+      "sha256": "sha256:4518e2fe43af85d241153f03e85e0fc16f52d89c07425fc500cfa23b8b59d108",
+      "size": 32225940,
+      "upstream": {
+        "etag": "\"0x8DF5631135EE0B4\"",
+        "last_modified": "Wed, 09 Dec 2026 20:14:48 GMT",
+        "sha256": "sha256:4518e2fe43af85d241153f03e85e0fc16f52d89c07425fc500cfa23b8b59d108",
+        "size": 32225940,
+        "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.deb"
+      },
+      "upstream_version": "1.76.1"
+    },
+    {
       "build_plan_digest": "sha256:aa981b10269665f13b7ba5ef51ea19dc20ff5ced2b35d26baa7a23445fdf9cf6",
       "created_at": "2026-07-11T15:13:39Z",
       "deb_control": {
@@ -1248,6 +1604,31 @@
       "upstream_version": "15.2.0-1"
     },
     {
+      "build_plan_digest": "sha256:7ed4c946ded67b35c6e44c8c9225ca0137b78440d77aad67940a56a924499a91",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "ripgrep",
+        "version": "16.0.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep"
+      },
+      "path": "packages/ripgrep/ripgrep_16.0.0-1_amd64.deb",
+      "sha256": "sha256:85805ba7789271983505acf690c9d9dcc53219e71cff87311e84e64cd1632939",
+      "size": 1700988,
+      "upstream": {
+        "etag": "\"0x8DF48EC148C276A\"",
+        "last_modified": "Sun, 22 Nov 2026 22:58:10 GMT",
+        "sha256": "sha256:85805ba7789271983505acf690c9d9dcc53219e71cff87311e84e64cd1632939",
+        "size": 1700988,
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep_16.0.0-1_amd64.deb"
+      },
+      "upstream_version": "16.0.0-1"
+    },
+    {
       "build_plan_digest": "sha256:984a1da5623ab41dfcfa59f9cd49c7a827948648269f9b06dba2771e8bb0a0ea",
       "created_at": "2026-07-13T03:37:54Z",
       "deb_control": {
@@ -1272,6 +1653,32 @@
         "url": "https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-unknown-linux-gnu.tar.gz"
       },
       "upstream_version": "v1.26.0"
+    },
+    {
+      "build_plan_digest": "sha256:03858c84996a0c617dcf4f7faf0c515922821d4e93e4d4e81761d5e643e079dc",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "starship",
+        "version": "1.28.1-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "1.28.1-1",
+        "package": "starship"
+      },
+      "path": "packages/starship/starship_1.28.1-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:ac9fe7845e700a495690ca01626aa6c2f418ebc54a08adddd73c530cc9b20548",
+      "size": 4072204,
+      "upstream": {
+        "etag": "\"0x8DF5DF76BA122C0\"",
+        "last_modified": "Sat, 19 Dec 2026 17:42:15 GMT",
+        "sha256": "sha256:8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0",
+        "size": 5434929,
+        "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "upstream_version": "v1.28.1"
     },
     {
       "build_plan_digest": "sha256:e999b6a6519b15c58c2076cd845d511fa3a5d72342d29e426baae9cdc15daf65",
@@ -1352,6 +1759,32 @@
       "upstream_version": "0.11.28"
     },
     {
+      "build_plan_digest": "sha256:1e84f8506052d7a747e9f6de1765d99d9b37d7f838000d01ca8031add987f915",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "uv",
+        "version": "0.14.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.14.0-1",
+        "package": "uv"
+      },
+      "path": "packages/uv/uv_0.14.0-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:18bead01c5aae3f9ec14279c181b18ce8023e8791d3b8ff0e82d67af7b4f9d1b",
+      "size": 12999010,
+      "upstream": {
+        "etag": "\"ca4ba0d88ea0f2052d0fe749fb6d6fa2\"",
+        "last_modified": "Thu, 17 Dec 2026 23:00:23 GMT",
+        "sha256": "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9",
+        "size": 17300110,
+        "url": "https://releases.astral.sh/github/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "upstream_version": "0.14.0"
+    },
+    {
       "build_plan_digest": "sha256:0de01f29b3826a2b4e9dbecb071311fc79c4995e2a22a329032080e564c85df5",
       "created_at": "2026-07-13T03:37:54Z",
       "deb_control": {
@@ -1402,6 +1835,32 @@
         "url": "https://github.com/ducaale/xh/releases/download/v0.26.2/xh-v0.26.2-x86_64-unknown-linux-musl.tar.gz"
       },
       "upstream_version": "v0.26.2"
+    },
+    {
+      "build_plan_digest": "sha256:d30bd8c0d93e568d1a4e0d858d6aabc9dc49393e6d59ca82771029b499a23188",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "xh",
+        "version": "0.26.3-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.26.3-1",
+        "package": "xh"
+      },
+      "path": "packages/xh/xh_0.26.3-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:f20db1557cfc2aa640bdbb0a53459458cf8bdd5ccff5d86daffeaaef943a0ef9",
+      "size": 3634092,
+      "upstream": {
+        "etag": "\"0x8DF2F4433315E57\"",
+        "last_modified": "Wed, 21 Oct 2026 07:23:27 GMT",
+        "sha256": "sha256:cbbf53bd76007d57d95e4bed8ba7fb3b7fcec22af4bdfc1ff119cd5de351e74f",
+        "size": 4655245,
+        "url": "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "upstream_version": "v0.26.3"
     },
     {
       "build_plan_digest": "sha256:6c6059c51cfc7517174e9f467dc1a817f2ee055acd7fa79f49c4658aa01075e2",
@@ -1506,6 +1965,32 @@
       "upstream_version": "v4.54.1"
     },
     {
+      "build_plan_digest": "sha256:10e3bbaaa473db2db5177de271136bf51238eab3925cdc132032e5427361b21a",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "yq",
+        "version": "4.55.1-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "4.55.1-1",
+        "package": "yq"
+      },
+      "path": "packages/yq/yq_4.55.1-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:aed7569c4a3d4992e9bc71e9eb4ae0b749febc7bd83c26e74b34b299deaa96c4",
+      "size": 5250104,
+      "upstream": {
+        "etag": "\"0x8DF58CB959CA941\"",
+        "last_modified": "Sun, 13 Dec 2026 03:45:52 GMT",
+        "sha256": "sha256:6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9",
+        "size": 15515808,
+        "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
+      },
+      "upstream_version": "v4.55.1"
+    },
+    {
       "build_plan_digest": "sha256:d050fc0d0e9c1bc058b9e54258a2f07ab0b27f236f5be74141b09870b89d1e25",
       "created_at": "2026-07-11T15:13:39Z",
       "deb_control": {
@@ -1558,6 +2043,32 @@
       "upstream_version": "v0.45.1"
     },
     {
+      "build_plan_digest": "sha256:77db1f390adb0c6798a69884f00a63e400615c39855205e75c6ef04fcaa22cbf",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "zellij",
+        "version": "0.46.2-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.46.2-1",
+        "package": "zellij"
+      },
+      "path": "packages/zellij/zellij_0.46.2-1_amd64.deb",
+      "revision": 1,
+      "sha256": "sha256:3617f7d852cf87af5cd8041aa09bb0c64625e103837575d72c0f7a462356e525",
+      "size": 27155526,
+      "upstream": {
+        "etag": "\"0x8DF60D64B1DBB1B\"",
+        "last_modified": "Wed, 23 Dec 2026 09:22:40 GMT",
+        "sha256": "sha256:f2b958c18cbb44dd05b6bc470e49fa96e1e20954de2b7c6436f9e8f2afc0e838",
+        "size": 36949097,
+        "url": "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-x86_64-unknown-linux-musl.tar.gz"
+      },
+      "upstream_version": "v0.46.2"
+    },
+    {
       "build_plan_digest": "sha256:ca379e9ec31432e9993c66636896a5576dbb8c774bc0de9928419a8725608774",
       "created_at": "2026-07-11T15:13:39Z",
       "deb_control": {
@@ -1581,10 +2092,35 @@
         "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide_0.10.0-1_amd64.deb"
       },
       "upstream_version": "0.10.0-1"
+    },
+    {
+      "build_plan_digest": "sha256:d167f93c74fc0f75f21c8bcbc2005f16b02dc1ae344ecf59f59fae28c99eb46f",
+      "created_at": "2026-12-28T11:22:00Z",
+      "deb_control": {
+        "architecture": "amd64",
+        "package": "zoxide",
+        "version": "0.11.0-1"
+      },
+      "deb_key": {
+        "arch": "amd64",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide"
+      },
+      "path": "packages/zoxide/zoxide_0.11.0-1_amd64.deb",
+      "sha256": "sha256:1d07eb12f37533fae3aa83c2d7d1e6a47fd7ad7e65695de36fb6abdc94a5bd2f",
+      "size": 492408,
+      "upstream": {
+        "etag": "\"0x8DF51267A82277B\"",
+        "last_modified": "Thu, 03 Dec 2026 10:16:21 GMT",
+        "sha256": "sha256:1d07eb12f37533fae3aa83c2d7d1e6a47fd7ad7e65695de36fb6abdc94a5bd2f",
+        "size": 492408,
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_amd64.deb"
+      },
+      "upstream_version": "0.11.0-1"
     }
   ],
-  "generated_at": "2026-12-28T09:07:42Z",
-  "plan_digest": "sha256:ba06e2dffaa47fbcbbbd5fc874ca4f5ee4cec27331939490b6a25125f40c561c",
+  "generated_at": "2026-12-28T11:22:00Z",
+  "plan_digest": "sha256:0282b72602bf3f718821e89a895a7f7058f89b7b8776ea7ee36151c401f04c3d",
   "publications": [
     {
       "artifact": {
@@ -1611,6 +2147,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.24.0-1",
+        "package": "argc",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.25.0-1",
+        "package": "argc"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "argc",
+              "--argc-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/argc.yaml",
+            "source_id": "argc",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.25.0-1",
         "package": "argc",
         "suite": "focal"
       }
@@ -1763,6 +2328,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic-musl"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic-musl.yaml",
+            "source_id": "difftastic-musl",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic-musl",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.1.7-1",
         "package": "doggo"
       },
@@ -1843,6 +2437,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.4.0-1",
+        "package": "doggo",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.5.0-1",
+        "package": "doggo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "doggo",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/doggo.yaml",
+            "source_id": "doggo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.5.0-1",
         "package": "doggo",
         "suite": "focal"
       }
@@ -1993,6 +2616,35 @@
     },
     {
       "artifact": {
+        "arch": "amd64",
+        "deb_version": "10.5.2",
+        "package": "fd"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fd",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fd.yaml",
+            "source_id": "fd",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "10.5.2",
+        "package": "fd",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
         "arch": "all",
         "deb_version": "7.9-1",
         "package": "fonts-maple-mono-nf-cn-unhinted"
@@ -2104,6 +2756,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.74.4-1",
+        "package": "fzf",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.77.0-1",
+        "package": "fzf"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fzf",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fzf.yaml",
+            "source_id": "fzf",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.77.0-1",
         "package": "fzf",
         "suite": "focal"
       }
@@ -2289,6 +2970,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.19.36",
+        "package": "mihomo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "mihomo",
+              "-v"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/mihomo.yaml",
+            "source_id": "mihomo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.19.36",
+        "package": "mihomo",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.4.11-1",
         "package": "prek"
       },
@@ -2369,6 +3079,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.5.4-1",
+        "package": "prek",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.6.2-1",
+        "package": "prek"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "prek",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/prek.yaml",
+            "source_id": "prek",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.6.2-1",
         "package": "prek",
         "suite": "focal"
       }
@@ -2492,6 +3231,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.76.1",
+        "package": "rclone"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rclone",
+              "version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/rclone.yaml",
+            "source_id": "rclone",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.76.1",
+        "package": "rclone",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "15.1.0-1",
         "package": "ripgrep"
       },
@@ -2550,6 +3318,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rg",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/ripgrep.yaml",
+            "source_id": "ripgrep",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.26.0-1",
         "package": "starship"
       },
@@ -2572,6 +3369,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.26.0-1",
+        "package": "starship",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.28.1-1",
+        "package": "starship"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "starship",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/starship.yaml",
+            "source_id": "starship",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.28.1-1",
         "package": "starship",
         "suite": "focal"
       }
@@ -2695,6 +3521,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.26.3-1",
+        "package": "xh"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "xh",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/xh.yaml",
+            "source_id": "xh",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.26.3-1",
+        "package": "xh",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "4.53.3-1",
         "package": "yq"
       },
@@ -2746,6 +3601,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "4.54.1-1",
+        "package": "yq",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "4.55.1-1",
+        "package": "yq"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "yq",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/yq.yaml",
+            "source_id": "yq",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "4.55.1-1",
         "package": "yq",
         "suite": "focal"
       }
@@ -2804,6 +3688,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.45.1-1",
+        "package": "zellij",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.46.2-1",
+        "package": "zellij"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zellij",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zellij.yaml",
+            "source_id": "zellij",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.46.2-1",
         "package": "zellij",
         "suite": "focal"
       }
@@ -2840,6 +3753,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zoxide",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zoxide.yaml",
+            "source_id": "zoxide",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide",
+        "suite": "focal"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.24.0-1",
         "package": "argc"
       },
@@ -2862,6 +3804,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.24.0-1",
+        "package": "argc",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.25.0-1",
+        "package": "argc"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "argc",
+              "--argc-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/argc.yaml",
+            "source_id": "argc",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.25.0-1",
         "package": "argc",
         "suite": "jammy"
       }
@@ -2920,6 +3891,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.26.1",
+        "package": "bat",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.27.0",
+        "package": "bat"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "bat",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/bat.yaml",
+            "source_id": "bat",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.27.0",
         "package": "bat",
         "suite": "jammy"
       }
@@ -3043,6 +4043,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "2.75.0",
+        "package": "chezmoi"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "chezmoi",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/chezmoi.yaml",
+            "source_id": "chezmoi",
+            "upstream_index": 5
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "2.75.0",
+        "package": "chezmoi",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.69.0-1",
         "package": "difftastic"
       },
@@ -3094,6 +4123,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.71.0-1",
+        "package": "difftastic",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic.yaml",
+            "source_id": "difftastic",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
         "package": "difftastic",
         "suite": "jammy"
       }
@@ -3152,6 +4210,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.71.0-1",
+        "package": "difftastic-musl",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic-musl"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic-musl.yaml",
+            "source_id": "difftastic-musl",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
         "package": "difftastic-musl",
         "suite": "jammy"
       }
@@ -3239,6 +4326,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.4.0-1",
+        "package": "doggo",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.5.0-1",
+        "package": "doggo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "doggo",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/doggo.yaml",
+            "source_id": "doggo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.5.0-1",
         "package": "doggo",
         "suite": "jammy"
       }
@@ -3389,6 +4505,35 @@
     },
     {
       "artifact": {
+        "arch": "amd64",
+        "deb_version": "10.5.2",
+        "package": "fd"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fd",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fd.yaml",
+            "source_id": "fd",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "10.5.2",
+        "package": "fd",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
         "arch": "all",
         "deb_version": "7.9-1",
         "package": "fonts-maple-mono-nf-cn-unhinted"
@@ -3500,6 +4645,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.74.4-1",
+        "package": "fzf",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.77.0-1",
+        "package": "fzf"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fzf",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fzf.yaml",
+            "source_id": "fzf",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.77.0-1",
         "package": "fzf",
         "suite": "jammy"
       }
@@ -3602,6 +4776,39 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "8.1.3-2-jammy",
+        "package": "jellyfin-ffmpeg8"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "/usr/lib/jellyfin-ffmpeg/ffmpeg",
+              "-version"
+            ],
+            [
+              "/usr/lib/jellyfin-ffmpeg/ffprobe",
+              "-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/jellyfin-ffmpeg8-jammy.yaml",
+            "source_id": "jellyfin-ffmpeg8-jammy",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "8.1.3-2-jammy",
+        "package": "jellyfin-ffmpeg8",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.9.0-1",
         "package": "jless"
       },
@@ -3776,6 +4983,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.19.36",
+        "package": "mihomo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "mihomo",
+              "-v"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/mihomo.yaml",
+            "source_id": "mihomo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.19.36",
+        "package": "mihomo",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.8.1-1",
         "package": "ouch"
       },
@@ -4001,6 +5237,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.5.4-1",
+        "package": "prek",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.6.2-1",
+        "package": "prek"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "prek",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/prek.yaml",
+            "source_id": "prek",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.6.2-1",
         "package": "prek",
         "suite": "jammy"
       }
@@ -4124,6 +5389,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.76.1",
+        "package": "rclone"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rclone",
+              "version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/rclone.yaml",
+            "source_id": "rclone",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.76.1",
+        "package": "rclone",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "15.1.0-1",
         "package": "ripgrep"
       },
@@ -4182,6 +5476,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rg",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/ripgrep.yaml",
+            "source_id": "ripgrep",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.26.0-1",
         "package": "starship"
       },
@@ -4204,6 +5527,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.26.0-1",
+        "package": "starship",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.28.1-1",
+        "package": "starship"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "starship",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/starship.yaml",
+            "source_id": "starship",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.28.1-1",
         "package": "starship",
         "suite": "jammy"
       }
@@ -4302,6 +5654,39 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.14.0-1",
+        "package": "uv"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "uv",
+              "--version"
+            ],
+            [
+              "uvx",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/uv.yaml",
+            "source_id": "uv",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.14.0-1",
+        "package": "uv",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.26.1-1",
         "package": "xh"
       },
@@ -4353,6 +5738,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.26.2-1",
+        "package": "xh",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.26.3-1",
+        "package": "xh"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "xh",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/xh.yaml",
+            "source_id": "xh",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.26.3-1",
         "package": "xh",
         "suite": "jammy"
       }
@@ -4411,6 +5825,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "4.54.1-1",
+        "package": "yq",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "4.55.1-1",
+        "package": "yq"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "yq",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/yq.yaml",
+            "source_id": "yq",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "4.55.1-1",
         "package": "yq",
         "suite": "jammy"
       }
@@ -4469,6 +5912,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.45.1-1",
+        "package": "zellij",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.46.2-1",
+        "package": "zellij"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zellij",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zellij.yaml",
+            "source_id": "zellij",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.46.2-1",
         "package": "zellij",
         "suite": "jammy"
       }
@@ -4505,6 +5977,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zoxide",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zoxide.yaml",
+            "source_id": "zoxide",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide",
+        "suite": "jammy"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.24.0-1",
         "package": "argc"
       },
@@ -4527,6 +6028,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.24.0-1",
+        "package": "argc",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.25.0-1",
+        "package": "argc"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "argc",
+              "--argc-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/argc.yaml",
+            "source_id": "argc",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.25.0-1",
         "package": "argc",
         "suite": "noble"
       }
@@ -4585,6 +6115,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.26.1",
+        "package": "bat",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.27.0",
+        "package": "bat"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "bat",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/bat.yaml",
+            "source_id": "bat",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.27.0",
         "package": "bat",
         "suite": "noble"
       }
@@ -4708,6 +6267,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "2.75.0",
+        "package": "chezmoi"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "chezmoi",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/chezmoi.yaml",
+            "source_id": "chezmoi",
+            "upstream_index": 5
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "2.75.0",
+        "package": "chezmoi",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.69.0-1",
         "package": "difftastic"
       },
@@ -4759,6 +6347,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.71.0-1",
+        "package": "difftastic",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic.yaml",
+            "source_id": "difftastic",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
         "package": "difftastic",
         "suite": "noble"
       }
@@ -4817,6 +6434,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.71.0-1",
+        "package": "difftastic-musl",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic-musl"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic-musl.yaml",
+            "source_id": "difftastic-musl",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
         "package": "difftastic-musl",
         "suite": "noble"
       }
@@ -4904,6 +6550,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.4.0-1",
+        "package": "doggo",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.5.0-1",
+        "package": "doggo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "doggo",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/doggo.yaml",
+            "source_id": "doggo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.5.0-1",
         "package": "doggo",
         "suite": "noble"
       }
@@ -5054,6 +6729,35 @@
     },
     {
       "artifact": {
+        "arch": "amd64",
+        "deb_version": "10.5.2",
+        "package": "fd"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fd",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fd.yaml",
+            "source_id": "fd",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "10.5.2",
+        "package": "fd",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
         "arch": "all",
         "deb_version": "7.9-1",
         "package": "fonts-maple-mono-nf-cn-unhinted"
@@ -5165,6 +6869,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.74.4-1",
+        "package": "fzf",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.77.0-1",
+        "package": "fzf"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fzf",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fzf.yaml",
+            "source_id": "fzf",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.77.0-1",
         "package": "fzf",
         "suite": "noble"
       }
@@ -5267,6 +7000,39 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "8.1.3-2-noble",
+        "package": "jellyfin-ffmpeg8"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "/usr/lib/jellyfin-ffmpeg/ffmpeg",
+              "-version"
+            ],
+            [
+              "/usr/lib/jellyfin-ffmpeg/ffprobe",
+              "-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/jellyfin-ffmpeg8-noble.yaml",
+            "source_id": "jellyfin-ffmpeg8-noble",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "8.1.3-2-noble",
+        "package": "jellyfin-ffmpeg8",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.9.0-1",
         "package": "jless"
       },
@@ -5441,6 +7207,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.19.36",
+        "package": "mihomo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "mihomo",
+              "-v"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/mihomo.yaml",
+            "source_id": "mihomo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.19.36",
+        "package": "mihomo",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.8.1-1",
         "package": "ouch"
       },
@@ -5666,6 +7461,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.5.4-1",
+        "package": "prek",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.6.2-1",
+        "package": "prek"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "prek",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/prek.yaml",
+            "source_id": "prek",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.6.2-1",
         "package": "prek",
         "suite": "noble"
       }
@@ -5789,6 +7613,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.76.1",
+        "package": "rclone"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rclone",
+              "version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/rclone.yaml",
+            "source_id": "rclone",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.76.1",
+        "package": "rclone",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "15.1.0-1",
         "package": "ripgrep"
       },
@@ -5847,6 +7700,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rg",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/ripgrep.yaml",
+            "source_id": "ripgrep",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.26.0-1",
         "package": "starship"
       },
@@ -5869,6 +7751,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.26.0-1",
+        "package": "starship",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.28.1-1",
+        "package": "starship"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "starship",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/starship.yaml",
+            "source_id": "starship",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.28.1-1",
         "package": "starship",
         "suite": "noble"
       }
@@ -5967,6 +7878,39 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.14.0-1",
+        "package": "uv"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "uv",
+              "--version"
+            ],
+            [
+              "uvx",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/uv.yaml",
+            "source_id": "uv",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.14.0-1",
+        "package": "uv",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.26.1-1",
         "package": "xh"
       },
@@ -6018,6 +7962,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.26.2-1",
+        "package": "xh",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.26.3-1",
+        "package": "xh"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "xh",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/xh.yaml",
+            "source_id": "xh",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.26.3-1",
         "package": "xh",
         "suite": "noble"
       }
@@ -6134,6 +8107,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "4.54.1-1",
+        "package": "yq",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "4.55.1-1",
+        "package": "yq"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "yq",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/yq.yaml",
+            "source_id": "yq",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "4.55.1-1",
         "package": "yq",
         "suite": "noble"
       }
@@ -6192,6 +8194,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.45.1-1",
+        "package": "zellij",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.46.2-1",
+        "package": "zellij"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zellij",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zellij.yaml",
+            "source_id": "zellij",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.46.2-1",
         "package": "zellij",
         "suite": "noble"
       }
@@ -6228,6 +8259,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zoxide",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zoxide.yaml",
+            "source_id": "zoxide",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide",
+        "suite": "noble"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.24.0-1",
         "package": "argc"
       },
@@ -6250,6 +8310,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.24.0-1",
+        "package": "argc",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.25.0-1",
+        "package": "argc"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "argc",
+              "--argc-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/argc.yaml",
+            "source_id": "argc",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.25.0-1",
         "package": "argc",
         "suite": "resolute"
       }
@@ -6308,6 +8397,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.26.1",
+        "package": "bat",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.27.0",
+        "package": "bat"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "bat",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/bat.yaml",
+            "source_id": "bat",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.27.0",
         "package": "bat",
         "suite": "resolute"
       }
@@ -6431,6 +8549,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "2.75.0",
+        "package": "chezmoi"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "chezmoi",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/chezmoi.yaml",
+            "source_id": "chezmoi",
+            "upstream_index": 5
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "2.75.0",
+        "package": "chezmoi",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.69.0-1",
         "package": "difftastic"
       },
@@ -6482,6 +8629,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.71.0-1",
+        "package": "difftastic",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic.yaml",
+            "source_id": "difftastic",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
         "package": "difftastic",
         "suite": "resolute"
       }
@@ -6540,6 +8716,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.71.0-1",
+        "package": "difftastic-musl",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.72.0-1",
+        "package": "difftastic-musl"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "difft",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/difftastic-musl.yaml",
+            "source_id": "difftastic-musl",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.72.0-1",
         "package": "difftastic-musl",
         "suite": "resolute"
       }
@@ -6627,6 +8832,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.4.0-1",
+        "package": "doggo",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.5.0-1",
+        "package": "doggo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "doggo",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/doggo.yaml",
+            "source_id": "doggo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.5.0-1",
         "package": "doggo",
         "suite": "resolute"
       }
@@ -6777,6 +9011,35 @@
     },
     {
       "artifact": {
+        "arch": "amd64",
+        "deb_version": "10.5.2",
+        "package": "fd"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fd",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fd.yaml",
+            "source_id": "fd",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "10.5.2",
+        "package": "fd",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
         "arch": "all",
         "deb_version": "7.9-1",
         "package": "fonts-maple-mono-nf-cn-unhinted"
@@ -6895,6 +9158,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.77.0-1",
+        "package": "fzf"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "fzf",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/fzf.yaml",
+            "source_id": "fzf",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.77.0-1",
+        "package": "fzf",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "25.7.1-1",
         "package": "helix"
       },
@@ -6983,6 +9275,39 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "8.1.3-1-resolute",
+        "package": "jellyfin-ffmpeg8",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "8.1.3-2-resolute",
+        "package": "jellyfin-ffmpeg8"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "/usr/lib/jellyfin-ffmpeg/ffmpeg",
+              "-version"
+            ],
+            [
+              "/usr/lib/jellyfin-ffmpeg/ffprobe",
+              "-version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/jellyfin-ffmpeg8-resolute.yaml",
+            "source_id": "jellyfin-ffmpeg8-resolute",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "8.1.3-2-resolute",
         "package": "jellyfin-ffmpeg8",
         "suite": "resolute"
       }
@@ -7164,6 +9489,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.19.36",
+        "package": "mihomo"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "mihomo",
+              "-v"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/mihomo.yaml",
+            "source_id": "mihomo",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.19.36",
+        "package": "mihomo",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.8.1-1",
         "package": "ouch"
       },
@@ -7389,6 +9743,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.5.4-1",
+        "package": "prek",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.6.2-1",
+        "package": "prek"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "prek",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/prek.yaml",
+            "source_id": "prek",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.6.2-1",
         "package": "prek",
         "suite": "resolute"
       }
@@ -7512,6 +9895,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "1.76.1",
+        "package": "rclone"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rclone",
+              "version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/rclone.yaml",
+            "source_id": "rclone",
+            "upstream_index": 3
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.76.1",
+        "package": "rclone",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "15.1.0-1",
         "package": "ripgrep"
       },
@@ -7570,6 +9982,35 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "rg",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/ripgrep.yaml",
+            "source_id": "ripgrep",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "16.0.0-1",
+        "package": "ripgrep",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "1.26.0-1",
         "package": "starship"
       },
@@ -7592,6 +10033,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "1.26.0-1",
+        "package": "starship",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "1.28.1-1",
+        "package": "starship"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "starship",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/starship.yaml",
+            "source_id": "starship",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "1.28.1-1",
         "package": "starship",
         "suite": "resolute"
       }
@@ -7690,6 +10160,39 @@
     {
       "artifact": {
         "arch": "amd64",
+        "deb_version": "0.14.0-1",
+        "package": "uv"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "uv",
+              "--version"
+            ],
+            [
+              "uvx",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/uv.yaml",
+            "source_id": "uv",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.14.0-1",
+        "package": "uv",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
         "deb_version": "0.26.1-1",
         "package": "xh"
       },
@@ -7741,6 +10244,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.26.2-1",
+        "package": "xh",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.26.3-1",
+        "package": "xh"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "xh",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/xh.yaml",
+            "source_id": "xh",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.26.3-1",
         "package": "xh",
         "suite": "resolute"
       }
@@ -7857,6 +10389,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "4.54.1-1",
+        "package": "yq",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "4.55.1-1",
+        "package": "yq"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "yq",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/yq.yaml",
+            "source_id": "yq",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "4.55.1-1",
         "package": "yq",
         "suite": "resolute"
       }
@@ -7915,6 +10476,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.45.1-1",
+        "package": "zellij",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.46.2-1",
+        "package": "zellij"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zellij",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zellij.yaml",
+            "source_id": "zellij",
+            "upstream_index": 2
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.46.2-1",
         "package": "zellij",
         "suite": "resolute"
       }
@@ -7944,6 +10534,35 @@
         "arch": "amd64",
         "component": "main",
         "deb_version": "0.10.0-1",
+        "package": "zoxide",
+        "suite": "resolute"
+      }
+    },
+    {
+      "artifact": {
+        "arch": "amd64",
+        "deb_version": "0.11.0-1",
+        "package": "zoxide"
+      },
+      "e2e_claims": [
+        {
+          "commands": [
+            [
+              "zoxide",
+              "--version"
+            ]
+          ],
+          "provenance": {
+            "source_file": "sources/zoxide.yaml",
+            "source_id": "zoxide",
+            "upstream_index": 1
+          }
+        }
+      ],
+      "key": {
+        "arch": "amd64",
+        "component": "main",
+        "deb_version": "0.11.0-1",
         "package": "zoxide",
         "suite": "resolute"
       }

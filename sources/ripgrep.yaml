@@ -18,3 +18,9 @@ upstream:
     suites: [focal, jammy, noble, resolute]
     url: "https://github.com/BurntSushi/ripgrep/releases/download/15.2.0/ripgrep_15.2.0-1_amd64.deb"
     sha256: "sha256:5af93eebe4c352474632cf1d28523b0e98bcd4e2f115a249a713b8d8c7d1d01c"
+
+  - version: 16.0.0-1
+    arch: amd64
+    suites: [focal, jammy, noble, resolute]
+    url: "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep_16.0.0-1_amd64.deb"
+    sha256: "sha256:85805ba7789271983505acf690c9d9dcc53219e71cff87311e84e64cd1632939"
