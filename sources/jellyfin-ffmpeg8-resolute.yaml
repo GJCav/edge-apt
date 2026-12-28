@@ -11,3 +11,9 @@ upstream:
     suites: [resolute]
     url: "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-1/jellyfin-ffmpeg8_8.1.3-1-resolute_amd64.deb"
     sha256: "sha256:2f4cf15936625c4bb13ea8ea0e2f35536be7ecb84af83372ff5df45cd861576a"
+
+  - version: 8.1.3-2-resolute
+    arch: amd64
+    suites: [resolute]
+    url: "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg8_8.1.3-2-resolute_amd64.deb"
+    sha256: "sha256:e8876066aa6579b1a00e21381e5400021e53a982723257bec6a3cef6c1ad4068"

@@ -18,3 +18,11 @@ upstream:
     url: "https://github.com/sigoden/argc/releases/download/v1.24.0/argc-v1.24.0-x86_64-unknown-linux-musl.tar.gz"
     sha256: "sha256:92e2c30ef078e0a66855b5bdd389cefa7ac6ef4c1fe0b177f3f0bf639891aa72"
     extract_path: argc
+
+  - version: v1.25.0
+    revision: 1
+    arch: amd64
+    suites: [focal, jammy, noble, resolute]
+    url: "https://github.com/sigoden/argc/releases/download/v1.25.0/argc-v1.25.0-x86_64-unknown-linux-musl.tar.gz"
+    sha256: "sha256:cb31d8709a09d382928955ffa32aee0d6948ad771576b9f2c1bfc7a81319631e"
+    extract_path: argc

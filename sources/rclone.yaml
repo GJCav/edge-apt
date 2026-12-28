@@ -24,3 +24,9 @@ upstream:
     suites: [focal, jammy, noble, resolute]
     url: "https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-linux-amd64.deb"
     sha256: "sha256:09c9f7606ed9e31eecc1eec26a89992cf2931a8d2d1a5f0ae2bb1c11630ffb15"
+
+  - version: 1.76.1
+    arch: amd64
+    suites: [focal, jammy, noble, resolute]
+    url: "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.deb"
+    sha256: "sha256:4518e2fe43af85d241153f03e85e0fc16f52d89c07425fc500cfa23b8b59d108"

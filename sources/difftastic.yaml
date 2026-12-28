@@ -26,3 +26,11 @@ upstream:
     url: "https://github.com/Wilfred/difftastic/releases/download/0.71.0/difft-0.71.0-x86_64-unknown-linux-gnu.tar.gz"
     sha256: "sha256:61aea5394a53c56f144637cf39b3a0c0dafa27769731745e5851ff276e6478da"
     extract_path: difft
+
+  - version: v0.72.0
+    revision: 1
+    arch: amd64
+    suites: [jammy, noble, resolute]
+    url: "https://github.com/Wilfred/difftastic/releases/download/0.72.0/difft-0.72.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256: "sha256:33ea1f003081e9f2422299a434e6040c89085bd9f102b08f3fe30393720d5d4a"
+    extract_path: difft
